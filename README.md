@@ -1,1 +1,1 @@
-# ALU Shell Project
+# alu-shell
